@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #111827;
+    line-height: 1.8;
+}
+
+.hero {
+    background: linear-gradient(135deg, #2563EB, #7C3AED, #06B6D4);
+    padding: 120px 20px 90px;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    top: -100px;
+    left: -80px;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    bottom: -120px;
+    right: -80px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    opacity: 0.95;
+    position: relative;
+    z-index: 2;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.policy-box {
+    background: white;
+    border-radius: 30px;
+    padding: 50px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section h2 {
+    font-size: 30px;
+    color: #2563EB;
+    margin-bottom: 18px;
+    position: relative;
+    padding-left: 18px;
+}
+
+.section h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 6px;
+    height: 35px;
+    border-radius: 20px;
+    background: linear-gradient(#2563EB, #7C3AED);
+}
+
+.section p {
+    color: #4B5563;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.section ul {
+    padding-left: 20px;
+}
+
+.section ul li {
+    margin-bottom: 12px;
+    color: #4B5563;
+}
+
+.contact-box {
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    padding: 40px;
+    border-radius: 25px;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.contact-box h3 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.contact-box p {
+    opacity: 0.95;
+    margin-bottom: 20px;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: white;
+    color: #2563EB;
+    padding: 14px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+    transform: translateY(-5px);
+    background: #111827;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    color: #D1D5DB;
+    margin-top: 50px;
+}
+
+@media(max-width:768px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .policy-box {
+        padding: 30px 20px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+}

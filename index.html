@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SNSKILLS - Creative Digital Solutions For Modern Brands</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- 2. NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">S</div>
+        SNSKILLS
+      </a>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary" style="font-size:14px;padding:10px 22px;">Get Started</a>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#" onclick="toggleMenu()">Home</a>
+      <a href="#services" onclick="toggleMenu()">Services</a>
+      <a href="#portfolio" onclick="toggleMenu()">Portfolio</a>
+      <a href="#about" onclick="toggleMenu()">About</a>
+      <a href="#pricing" onclick="toggleMenu()">Pricing</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- 3. HERO SECTION -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content fade-in">
+        <div class="hero-badge">We Build Digital Success</div>
+        <h1>Creative Digital<br><span>Solutions For</span><br>Modern Brands</h1>
+        <p class="hero-desc">We help businesses grow with stunning design, marketing, AI solutions, and modern web experiences.</p>
+        <div class="hero-btns">
+          <a href="#services" class="btn btn-primary">Explore Services →</a>
+          <a href="#portfolio" class="btn btn-outline">View Portfolio</a>
+        </div>
+        <div class="hero-clients">
+          <div class="client-avatars">
+            <div class="av">S</div>
+            <div class="av" style="background:linear-gradient(135deg,#f093fb,#f5576c)">A</div>
+            <div class="av" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">M</div>
+            <div class="av" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">R</div>
+            <div class="av" style="background:linear-gradient(135deg,#fa709a,#fee140)">K</div>
+          </div>
+          <div class="client-text">
+            <strong>50+ Happy Clients Worldwide</strong>
+            ⭐⭐⭐⭐⭐ 5.0 Average Rating
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual fade-in" style="transition-delay:.2s">
+    <div class="hero-visual fade-in" style="transition-delay:.2s">
+    
+      <div class="hero-cards">
+    
+        <!-- CARD 1 -->
+        <div class="hero-card">
+    
+          <!-- ANIMATED GLOW -->
+          <div class="card-glow"></div>
+    
+          <!-- FLOATING SHAPES -->
+          <div class="shape shape1"></div>
+          <div class="shape shape2"></div>
+          <div class="shape shape3"></div>
+    
+          <h4>Design</h4>
+          <p>UI/UX & Brand Identity</p>
+    
+        </div>
+    
+        <!-- CARD 2 -->
+        <div class="hero-card">
+    
+          <div class="card-glow"></div>
+    
+          <div class="shape shape1"></div>
+          <div class="shape shape2"></div>
+          <div class="shape shape3"></div>
+    
+          <h4>Marketing</h4>
+          <p>Meta & Google Ads</p>
+    
+        </div>
+    
+        <!-- CARD 3 -->
+        <div class="hero-card">
+    
+          <div class="card-glow"></div>
+    
+          <div class="shape shape1"></div>
+          <div class="shape shape2"></div>
+          <div class="shape shape3"></div>
+    
+          <h4>Web Dev</h4>
+          <p>Modern Websites</p>
+    
+        </div>
+    
+      </div>
+    
+    </div>
+          
+</section>
+
+<!-- 4. SERVICES SECTION -->
+<section class="services" id="services">
+  <div class="container">
+
+    <div class="services-header fade-in">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Our Premium Services</h2>
+      <p class="section-sub">High-quality digital services to grow your brand and business.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card fade-in" id="card1">
+        <div class="tracker-dot"></div>
+        <h3>Graphic Design</h3>
+        <ul>
+          <li>Social Media Design</li>
+          <li>Branding & Identity</li>
+          <li>UI/UX Design</li>
+          <li>Thumbnails & Posters</li>
+        </ul>
+      </div>
+
+      <div class="service-card fade-in" id="card2">
+        <div class="tracker-dot"></div>
+        <h3>Digital Marketing</h3>
+        <ul>
+          <li>SEO Optimization</li>
+          <li>Meta & Google Ads</li>
+          <li>Strategy & Planning</li>
+          <li>Growth Campaigns</li>
+        </ul>
+      </div>
+
+      <div class="service-card fade-in" id="card3">
+        <div class="tracker-dot"></div>
+        <h3>Web Development</h3>
+        <ul>
+          <li>Business Websites</li>
+          <li>Landing Pages</li>
+          <li>E-commerce</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+
+      <div class="service-card fade-in" id="card4">
+        <div class="tracker-dot"></div>
+        <h3>SEO Optimization</h3>
+        <ul>
+          <li>On-Page SEO</li>
+          <li>Technical SEO</li>
+          <li>Keyword Research</li>
+          <li>Google Ranking</li>
+        </ul>
+      </div>
+
+      <div class="service-card fade-in" id="card5">
+        <div class="tracker-dot"></div>
+        <h3>Business Solutions</h3>
+        <ul>
+          <li>Brand Strategy</li>
+          <li>Lead Generation</li>
+          <li>Client Management</li>
+          <li>Sales Optimization</li>
+        </ul>
+      </div>
+
+      <div class="service-card fade-in" id="card6">
+        <div class="tracker-dot"></div>
+        <h3>AI Ads Design</h3>
+        <ul>
+          <li>AI Ad Creatives</li>
+          <li>Product Ads Design</li>
+          <li>Meta Ad Visuals</li>
+          <li>Creative Campaigns</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- =========================
+     FUTURISTIC PORTFOLIO
+========================= -->
+
+<section class="ultra-portfolio" id="portfolio">
+
+  <!-- BACKGROUND -->
+  <div class="bg-blur blur-left"></div>
+  <div class="bg-blur blur-right"></div>
+
+  <div class="portfolio-top">
+
+    <span class="portfolio-tag">
+      ✦ Our Creative Work
+    </span>
+
+    <h2>
+      Portfolio That <br>
+      Feels Alive
+    </h2>
+
+    <p>
+      Interactive experiences with modern motion,
+      premium visuals and futuristic UI.
+    </p>
+
+  </div>
+
+  <!-- PORTFOLIO GRID -->
+
+  <div class="ultra-grid">
+
+    <!-- CARD -->
+
+    <div class="ultra-card">
+
+      <!-- CURSOR LIGHT -->
+      <div class="mouse-light"></div>
+
+      <!-- PARTICLES -->
+      <div class="particles"></div>
+
+      <!-- TOP -->
+      <div class="card-top gradient1">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+
+        <h3>Social Media</h3>
+
+      </div>
+
+      <!-- CONTENT -->
+      <div class="card-content">
+
+        <span>Graphic Design</span>
+
+        <h4>
+          Creative Campaign Design
+        </h4>
+
+        <p>
+          Premium social media visuals
+          with interactive animations.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+
+    <div class="ultra-card">
+
+      <div class="mouse-light"></div>
+
+      <div class="particles"></div>
+
+      <div class="card-top gradient2">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+
+        <h3>Web Design</h3>
+
+      </div>
+
+      <div class="card-content">
+
+        <span>Development</span>
+
+        <h4>
+          Interactive Agency Website
+        </h4>
+
+        <p>
+          Modern responsive websites
+          with smooth user experience.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+
+    <div class="ultra-card">
+
+      <div class="mouse-light"></div>
+
+      <div class="particles"></div>
+
+      <div class="card-top gradient3">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+
+        <h3>Branding</h3>
+
+      </div>
+
+      <div class="card-content">
+
+        <span>Identity</span>
+
+        <h4>
+          Premium Brand Identity
+        </h4>
+
+        <p>
+          Elegant branding systems
+          with modern aesthetics.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+
+    <div class="ultra-card">
+
+      <div class="mouse-light"></div>
+
+      <div class="particles"></div>
+
+      <div class="card-top gradient4">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+
+        <h3>SEO Growth</h3>
+
+      </div>
+
+      <div class="card-content">
+
+        <span>Marketing</span>
+
+        <h4>
+          Organic Ranking Strategy
+        </h4>
+
+        <p>
+          Smart SEO optimization
+          and traffic growth systems.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+   
+<!-- 6. STATS SECTION -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-in">
+        <div class="stat-num" data-target="100">0</div>
+        <div class="stat-label">Projects Completed</div>
+      </div>
+      <div class="stat-item fade-in" style="transition-delay:.1s">
+        <div class="stat-num" data-target="50">0</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat-item fade-in" style="transition-delay:.2s">
+        <div class="stat-num" data-target="5">0</div>
+        <div class="stat-label">Average Rating ⭐</div>
+      </div>
+      <div class="stat-item fade-in" style="transition-delay:.3s">
+        <div class="stat-num">Fast</div>
+        <div class="stat-label">On-Time Delivery</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ABOUT SECTION -->
+<section class="about-section">
+
+  <div class="bg-circle one"></div>
+  <div class="bg-circle two"></div>
+
+  <div class="about-container">
+
+    <!-- LEFT SIDE -->
+    <div class="about-left">
+
+      <div class="gradient-box">
+
+        <!-- ROBOT -->
+        <div class="robot-container">
+
+          <div class="robot">
+
+            <div class="antenna"></div>
+
+            <!-- HEAD -->
+            <div class="head">
+
+              <div class="eye left-eye"></div>
+              <div class="eye right-eye"></div>
+
+              <div class="mouth"></div>
+
+            </div>
+
+            <!-- BODY -->
+            <div class="body">
+
+              <div class="screen"></div>
+
+              <div class="buttons">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+            </div>
+
+            <!-- ARMS -->
+            <div class="arm left-arm"></div>
+            <div class="arm right-arm"></div>
+
+            <!-- LEGS -->
+            <div class="leg left-leg"></div>
+            <div class="leg right-leg"></div>
+
+          </div>
+
+        </div>
+
+       
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="about-right">
+
+      <p class="small-title">ABOUT US</p>
+
+      <h1>
+        We Are <br>
+        SNSKILLS
+      </h1>
+
+      <p class="desc">
+        SNSKILLS is a creative digital agency helping brands grow through
+        design, marketing, development, AI, and modern solutions.
+      </p>
+
+      <p class="desc">
+        Our mission is to deliver innovative, result-driven digital services
+        that help businesses stand out in the digital world.
+      </p>
+
+      <!-- SKILLS -->
+      <div class="skill">
+        <div class="skill-top">
+          <span>Design & Branding</span>
+          <span>90%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill fill1"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Digital Marketing</span>
+          <span>85%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill fill2"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Web Development</span>
+          <span>95%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill fill3"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>AI Solutions</span>
+          <span>88%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill fill4"></div>
+        </div>
+      </div>
+
+      <button class="about-btn">
+          <a href="#contact">Work With Us →</a>
+  
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- 8. TESTIMONIALS SECTION -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="testimonials-header fade-in">
+      <div class="section-label">Testimonials</div>
+      <h2 class="section-title">What Our Clients Say</h2>
+    </div>
+    <div class="testimonials-slider">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"SNSKILLS transformed our brand completely! Their design and marketing strategies helped us grow three times. Absolutely outstanding work!"</p>
+          <div class="testimonial-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#667eea,#764ba2)">S</div>
+            <div>
+              <div class="t-name">Sarah Johnson</div>
+              <div class="t-role">CEO, Fashion Brand</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Excellent work, highly professional team. Our website and ads performance improved significantly. Best agency we have ever worked with!"</p>
+          <div class="testimonial-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">M</div>
+            <div>
+              <div class="t-name">Mike Anderson</div>
+              <div class="t-role">Marketing Head</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Creative, fast, and reliable! SNSKILLS is our go-to partner for all digital solutions. They always deliver more than expected."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">D</div>
+            <div>
+              <div class="t-name">David Smith</div>
+              <div class="t-role">Founder, TechFirm</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Amazing AI solutions and web development. They helped us automate our workflow and saved us hours every week. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#fa709a,#fee140)">R</div>
+            <div>
+              <div class="t-name">Rania Khan</div>
+              <div class="t-role">E-commerce Owner</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-btns">
+      <button class="slider-btn" onclick="slideTestimonials(-1)">←</button>
+      <div class="slider-dots" id="sliderDots">
+        <div class="dot active" onclick="goToSlide(0)"></div>
+        <div class="dot" onclick="goToSlide(1)"></div>
+        <div class="dot" onclick="goToSlide(2)"></div>
+        <div class="dot" onclick="goToSlide(3)"></div>
+      </div>
+      <button class="slider-btn" onclick="slideTestimonials(1)">→</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- 9. PRICING SECTION -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="pricing-header fade-in">
+      <div class="section-label">Pricing Plans</div>
+      <h2 class="section-title">Choose The Perfect Plan</h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card fade-in">
+        <div class="pricing-name">Starter</div>
+        <div class="pricing-price">$100</div>
+        <div class="pricing-per">/month</div>
+        <ul class="pricing-features">
+          <li>5 Social Media Posts</li>
+          <li>Basic SEO</li>
+          <li>1 Website Page</li>
+          <li>Support (Email)</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Get Started</a>
+      </div>
+      <div class="pricing-card popular fade-in" style="transition-delay:.1s">
+        <div class="popular-badge">🔥 Popular</div>
+        <div class="pricing-name">Professional</div>
+        <div class="pricing-price" style="color:#fff">$399</div>
+        <div class="pricing-per">/month</div>
+        <ul class="pricing-features">
+          <li>All Starter Features</li>
+          <li>Google Ads Setup</li>
+          <li>5 Website Pages</li>
+          <li>Monthly Report</li>
+          <li>Priority Support</li>
+        </ul>
+        <a href="#contact" class="btn btn-white" style="width:100%;justify-content:center">Get Started</a>
+      </div>
+      <div class="pricing-card fade-in" style="transition-delay:.2s">
+        <div class="pricing-name">Premium</div>
+        <div class="pricing-price">$599</div>
+        <div class="pricing-per">/month</div>
+        <ul class="pricing-features">
+          <li>All Professional Features</li>
+          <li>AI Ads Design</li>
+          <li>Website SEO</li>
+          <li>Unlimited Revisions</li>
+          <li>24/7 Support</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/92-3158381948" class="whatsapp-btn" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a><!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- 10. CONTACT SECTION -->
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-header fade-in">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Let's Work Together</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form fade-in">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter Your Name" id="contactName">
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" placeholder="@example.com" id="contactEmail">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Select Service</label>
+          <select id="contactService">
+            <option value="">-- Choose a Service --</option>
+            <option>Graphic Design</option>
+            <option>Digital Marketing</option>
+            <option>Web Development</option>
+            <option>Prompt Engineering</option>
+            <option>YouTube Video Generation</option>
+            <option>AI Ads Design</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Message</label>
+          <textarea placeholder="Tell us about your project..." id="contactMessage"></textarea>
+        </div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;padding:14px;" onclick="submitForm()">Send Message →</button>
+      </div>
+      <div class="contact-info fade-in" style="transition-delay:.2s">
+        <h3 class="contact-info-title">Contact Information</h3>
+        <p class="contact-info-desc">Ready to start your project? Reach out to us and we'll get back to you within 24 hours.</p>
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div>
+            <div class="info-label">Email</div>
+            <div class="info-value">sf3785724@gmail.com</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">💬</div>
+          <div>
+            <div class="info-label">WhatsApp</div>
+            <div class="info-value">+92-3158381948</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div>
+            <div class="info-label">Residence</div>
+            <div class="info-value">Pakistan, Karachi</div>
+          </div>
+        </div>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps?q=Karachi+Polytechnic+Institute,+Karachi,+Pakistan&output=embed" width="100%"
+          height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+        <div style="display:flex;gap:10px;margin-top:16px">
+          <a href="www.facebook.com/share/1CU5CPErcJ" style="width:38px;height:38px;background:var(--blue-soft);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--blue);font-weight:700;font-size:13px">𝗙</a>
+          <a href="https://www.instagram.com/safanoor_ansari/" style="width:38px;height:38px;background:var(--blue-soft);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--blue);font-weight:700;font-size:13px">ig</a>
+          <a href="https://www.linkedin.com/in/safa-noor-2609a0379?utm_source=share_via&utm_content=profile&utm_medium=member_android"" style="width:38px;height:38px;background:var(--blue-soft);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--blue);font-weight:700;font-size:13px">in</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- 12. NEWSLETTER -->
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <h2>✉️ Get Creative Insights Weekly</h2>
+        <p>Tips, trends and strategies to grow your brand.</p>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email..." id="newsletterEmail">
+        <button class="btn btn-primary" onclick="subscribeNewsletter()">Subscribe Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="logo-icon">S</div>SNSKILLS</div>
+        <p>Creative Digital Agency helping brands grow through design, marketing, development, AI, and modern solutions.</p>
+        <div class="footer-socials">
+          <a href="www.facebook.com/share/1CU5CPErcJ">𝗙</a>
+          <a href="https://www.linkedin.com/in/safa-noor-2609a0379?utm_source=share_via&utm_content=profile&utm_medium=member_android">in</a>
+          <a href="https://www.instagram.com/safanoor_ansari/">ig</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Our Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Graphic Design</a></li>
+          <li><a href="#services">Digital Marketing</a></li>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Seo Optimization</a></li>
+          <li><a href="#services">Business Solutions</a></li>
+          <li><a href="#services">AI Ads Design</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Contact Us</div>
+        <ul class="footer-links">
+          <li><a href="sf3785724@gmail.com">sf3785724@gmail.com</a></li>
+          <li><a href="+92-3158381948">+92-3158381948</a></li>
+          <li><a href="#">Karchi, Pakistan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SNSKILLS. All Rights Reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="privacy.html" style="color:#475569;font-size:13px">Privacy Policy</a>
+        <a href="terms.html" style="color:#475569;font-size:13px">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+</body>
+<script src="script.js"></script>
+</html>
